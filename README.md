@@ -36,3 +36,8 @@ $p = Start-Process .\DualClock.exe -ArgumentList '--check' -Wait -PassThru -Redi
 Get-Content .\check.log
 $p.ExitCode
 ~~~
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。
+
